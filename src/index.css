@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: gilroy;
+  color: #fff;
+}
+
+html,body{
+  height: 100%;
+  width: 100%;
+}
+
+
+body{
+  background-color: #111;
+  padding: 50px;
+}
+
+.box{
+  background-color: crimson;
+  height:  70px;
+  width: 70px;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+.box2{
+  background-color: yellow;
+  height: 70px;
+  width: 70px;
+  border-radius: 10px;
+   margin: 10px;
+}
+
+.box3{
+  background-color: violet;
+  height: 70px;
+  width: 70px;
+  border-radius: 10px;
+   margin: 10px;
+}
+
+.box4{
+  background-color: brown;
+  height: 70px;
+  width: 70px;
+  border-radius: 50%;
+   margin: 10px;
+}
+
+.horizontal-line{
+  margin: 10px;
+}
+
+.main{
+  display: flex;
+  height: 40vh;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  border: 1px solid #111;
+}
+
+.container-1 , .container-2{
+  border: 3px solid #fff;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.sqaure1{
+  background-color: green;
+  height: 70px;
+  width: 70px;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+.circle1{
+  background-color: aqua;
+  height: 70px;
+  width: 170px;
+  border-radius: 5%;
+  margin: 10px;
+}
+
+
+/* home component css starts here */
+main{
+  height: 100vh;
+  width: 100%;
+  background-color: #111;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+button{
+  padding: 20px 40px;
+  font-size: 25px;
+  font-weight: 700;
+  border-radius: 10px;
+  background: darkcyan;
+}
+
+.home-box{
+  height: 400px;
+  width: 400px;
+  background: crimson;
+  border-radius: 20px;
+}
+
+
+button:active{
+  transform: scale(0.97);
+}
